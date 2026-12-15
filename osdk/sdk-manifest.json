@@ -1,0 +1,90 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isic-142-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsic1420",
+  "ontologySha256": "f2408b1a9e374655e977bc26956def003c6fa4cfc3300bc83c364d41ab5e2092",
+  "ontologyMetadataSha256": "6c3b5c7aa6cf8d37af5b9be50b37fba38aff5875c16896408dfab2ba38327242",
+  "sdkTreeSha256": "08d50da360bb1d86719b6510fa64f82066e06e1cc165820ebf926a9f77bf959c",
+  "fileCount": 20,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "3548ff7917cc88be71fde4734fe03954284e43dcfaa786246600d279c69b2d06"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "9c834064a3d61130c7e2c3e941a1617578472fa76bced747039f5c3df4603ac9"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "769234327252b449b6c02b1a1587c854b26992018b0060beb39494c0ae2e33b4"
+    },
+    {
+      "path": "sdk/ontology/actions/certifyPeltProvenance.ts",
+      "sha256": "0a8a3bcde8786c14c106d3cf6c4cb4084424e56edd177f68c0c734f5b6439af3"
+    },
+    {
+      "path": "sdk/ontology/actions/createProductionBatch.ts",
+      "sha256": "bc5206b0fb1c332b7a63369762da904d40138f6f6bd7edcde7613edd1d77c0a2"
+    },
+    {
+      "path": "sdk/ontology/actions/dispatchFinishedShipment.ts",
+      "sha256": "3b29dc742900d23634fc51d304e6759f46ee1f238ecb6d0b145bd9e922e35378"
+    },
+    {
+      "path": "sdk/ontology/actions/raiseSafetyConcern.ts",
+      "sha256": "a3600bd59fb1a99d41e61f955354e6834ff8a64ec6fe697ce907c88c80e99482"
+    },
+    {
+      "path": "sdk/ontology/actions/recordQualityInspection.ts",
+      "sha256": "dec2b9c3272192470ad816a8f0d384cf429ddd69b61662e6143c800087c2816a"
+    },
+    {
+      "path": "sdk/ontology/actions/scheduleLineMaintenance.ts",
+      "sha256": "a1603118a391f964bbbb3c341805146e626c081a8ab3bf3c624337761a11878c"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "4f1f4ea2e76108c0b0e95bb1e358eeec5f6fd2ee72bd7a772144ae36d71591cb"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "e8fd764ead12f9959abf96bb8367798812a277cc70503f98a4df4ea012bf8245"
+    },
+    {
+      "path": "sdk/ontology/objects/CuttingSewingLine.ts",
+      "sha256": "17e1c0f24b582038a10db2af94acbcf456bc0c787f0b8f51499a1cc52ef99525"
+    },
+    {
+      "path": "sdk/ontology/objects/FinishedGarmentShipment.ts",
+      "sha256": "99c292db8413af49209605192c94039b74d3784f046aff4b0f5eb5a42bc3a1f1"
+    },
+    {
+      "path": "sdk/ontology/objects/PeltProvenanceRecord.ts",
+      "sha256": "0ccc2022166ca839c0ee6ae8f435089eea99860740292cccbe8d3fe9d0918c5f"
+    },
+    {
+      "path": "sdk/ontology/objects/ProductionBatch.ts",
+      "sha256": "c30f8c8b9280625e2ad37fca5f0e267f0258acd269b8579b2308e47be928ebe1"
+    },
+    {
+      "path": "sdk/ontology/objects/QualityInspection.ts",
+      "sha256": "6c7243943cbf7aa053417d4889b9fd5ad329843eb61f0476ab90c01b4a9a5ab7"
+    },
+    {
+      "path": "sdk/ontology/objects/SafetyConcernFlag.ts",
+      "sha256": "a5919197ff08008f867ecaa635f874f1e9e71f2cc4e95f9044d7de59ed66baeb"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
