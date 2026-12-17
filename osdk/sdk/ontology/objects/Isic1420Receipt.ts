@@ -1,7 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { ProductionBatch } from './ProductionBatch.js';
+import type { Isic1420SchemeEntry } from './Isic1420SchemeEntry.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -15,39 +15,34 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace CuttingSewingLine {
+export namespace Isic1420Receipt {
   export type PropertyKeys =
-    | 'batchId'
-    | 'capacityPerDay'
+    | 'canonicalTargetId'
     | 'createdAt'
     | 'egressPermitted'
     | 'executionMode'
     | 'governanceStatus'
-    | 'isOperational'
-    | 'lastMaintenanceAt'
-    | 'lineId'
-    | 'lineName'
-    | 'locationCode'
+    | 'ontologyVerificationState'
+    | 'receiptId'
+    | 'repositoryAnchorId'
+    | 'rootCid'
+    | 'schemeEntryId'
+    | 'storageBackend'
     | 'updatedAt'
-    | 'validationDigest';
+    | 'validationDigest'
+    | 'verifiedAt';
 
   export interface Links {
-    readonly batchesProcessed: $SingleLinkAccessor<ProductionBatch>;
+    readonly schemeEntry: $SingleLinkAccessor<Isic1420SchemeEntry>;
   }
 
   export interface Props {
     /**
      *   property status: active
      *
-     *   display name: 'BatchId'
+     *   display name: 'CanonicalTargetId'
      */
-    readonly batchId: $PropType['string'] | undefined;
-    /**
-     *   property status: active
-     *
-     *   display name: 'CapacityPerDay'
-     */
-    readonly capacityPerDay: $PropType['integer'] | undefined;
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -75,33 +70,39 @@ export namespace CuttingSewingLine {
     /**
      *   property status: active
      *
-     *   display name: 'IsOperational'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly isOperational: $PropType['boolean'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'LastMaintenanceAt'
+     *   display name: 'ReceiptId'
      */
-    readonly lastMaintenanceAt: $PropType['timestamp'] | undefined;
+    readonly receiptId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'LineId'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly lineId: $PropType['string'];
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'LineName'
+     *   display name: 'RootCid'
      */
-    readonly lineName: $PropType['string'] | undefined;
+    readonly rootCid: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'LocationCode'
+     *   display name: 'SchemeEntryId'
      */
-    readonly locationCode: $PropType['string'] | undefined;
+    readonly schemeEntryId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'StorageBackend'
+     */
+    readonly storageBackend: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -114,38 +115,44 @@ export namespace CuttingSewingLine {
      *   display name: 'ValidationDigest'
      */
     readonly validationDigest: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'VerifiedAt'
+     */
+    readonly verifiedAt: $PropType['timestamp'] | undefined;
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<CuttingSewingLine, CuttingSewingLine.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isic1420Receipt, Isic1420Receipt.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof CuttingSewingLine.Props = keyof CuttingSewingLine.Props,
-  > = $Osdk.Instance<CuttingSewingLine, OPTIONS, K>;
+    K extends keyof Isic1420Receipt.Props = keyof Isic1420Receipt.Props,
+  > = $Osdk.Instance<Isic1420Receipt, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof CuttingSewingLine.Props = keyof CuttingSewingLine.Props,
+    K extends keyof Isic1420Receipt.Props = keyof Isic1420Receipt.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface CuttingSewingLine extends $ObjectTypeDefinition {
+export interface Isic1420Receipt extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'CuttingSewingLine';
-  primaryKeyApiName: 'lineId';
+  apiName: 'Isic1420Receipt';
+  primaryKeyApiName: 'receiptId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: CuttingSewingLine.ObjectSet;
-    props: CuttingSewingLine.Props;
-    linksType: CuttingSewingLine.Links;
-    strictProps: CuttingSewingLine.StrictProps;
-    requiredProps: 'lineId';
-    apiName: 'CuttingSewingLine';
-    description: 'A physical production line (cutting table, sewing station, or full line) used to process fur pelts into garments.';
-    displayName: 'Cutting & Sewing Line';
+    objectSet: Isic1420Receipt.ObjectSet;
+    props: Isic1420Receipt.Props;
+    linksType: Isic1420Receipt.Links;
+    strictProps: Isic1420Receipt.StrictProps;
+    requiredProps: 'receiptId';
+    apiName: 'Isic1420Receipt';
+    description: 'Content-addressed CARv2 / B2 persistence receipt for ISIC-1420.';
+    displayName: 'ISIC-1420 Yataverse Receipt';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -153,30 +160,24 @@ export interface CuttingSewingLine extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      batchesProcessed: $ObjectMetadata.Link<ProductionBatch, false>;
+      schemeEntry: $ObjectMetadata.Link<Isic1420SchemeEntry, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'lineId';
+    primaryKeyApiName: 'receiptId';
     primaryKeyType: 'string';
     properties: {
       /**
        *   property status: active
        *
-       *   display name: 'BatchId'
+       *   display name: 'CanonicalTargetId'
        */
-      batchId: $PropertyDef<'string', 'nullable', 'single'>;
-      /**
-       *   property status: active
-       *
-       *   display name: 'CapacityPerDay'
-       */
-      capacityPerDay: $PropertyDef<'integer', 'nullable', 'single'>;
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -204,33 +205,39 @@ export interface CuttingSewingLine extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'IsOperational'
+       *   display name: 'OntologyVerificationState'
        */
-      isOperational: $PropertyDef<'boolean', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'LastMaintenanceAt'
+       *   display name: 'ReceiptId'
        */
-      lastMaintenanceAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      receiptId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'LineId'
+       *   display name: 'RepositoryAnchorId'
        */
-      lineId: $PropertyDef<'string', 'non-nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'LineName'
+       *   display name: 'RootCid'
        */
-      lineName: $PropertyDef<'string', 'nullable', 'single'>;
+      rootCid: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'LocationCode'
+       *   display name: 'SchemeEntryId'
        */
-      locationCode: $PropertyDef<'string', 'nullable', 'single'>;
+      schemeEntryId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'StorageBackend'
+       */
+      storageBackend: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -243,22 +250,28 @@ export interface CuttingSewingLine extends $ObjectTypeDefinition {
        *   display name: 'ValidationDigest'
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'VerifiedAt'
+       */
+      verifiedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
     };
-    rid: 'ri.CuttingSewingLine';
+    rid: 'ri.Isic1420Receipt';
     status: 'ACTIVE';
-    titleProperty: 'lineId';
+    titleProperty: 'receiptId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const CuttingSewingLine = {
+export const Isic1420Receipt = {
   type: 'object',
-  apiName: 'CuttingSewingLine',
+  apiName: 'Isic1420Receipt',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'lineId',
+  primaryKeyApiName: 'receiptId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.CuttingSewingLine',
+    rid: 'ri.Isic1420Receipt',
   },
-} satisfies CuttingSewingLine & { internalDoNotUseMetadata: { rid: string } } as CuttingSewingLine;
+} satisfies Isic1420Receipt & { internalDoNotUseMetadata: { rid: string } } as Isic1420Receipt;

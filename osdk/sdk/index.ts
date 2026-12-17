@@ -1,23 +1,16 @@
-export {
-  certifyPeltProvenance,
-  createProductionBatch,
-  dispatchFinishedShipment,
-  raiseSafetyConcern,
-  recordQualityInspection,
-  scheduleLineMaintenance,
-} from './ontology/actions.js';
+export { confirmTaxonomyScheme, recordCrosswalkEdge, registerConceptNode } from './ontology/actions.js';
 export * as $Actions from './ontology/actions.js';
 export {} from './ontology/agents.js';
 export * as $Agents from './ontology/agents.js';
 export { DomainGovernedArtifact } from './ontology/interfaces.js';
 export * as $Interfaces from './ontology/interfaces.js';
 export {
-  CuttingSewingLine,
-  FinishedGarmentShipment,
-  PeltProvenanceRecord,
-  ProductionBatch,
-  QualityInspection,
-  SafetyConcernFlag,
+  RepositoryAnchor,
+  Isic1420ConceptNode,
+  Isic1420CrosswalkEdge,
+  Isic1420Receipt,
+  Isic1420SchemeEntry,
+  BunruiTaikeiScheme,
 } from './ontology/objects.js';
 export * as $Objects from './ontology/objects.js';
 export {} from './ontology/queries.js';
